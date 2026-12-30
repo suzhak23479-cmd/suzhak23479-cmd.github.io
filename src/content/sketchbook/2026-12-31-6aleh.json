@@ -1,0 +1,65 @@
+{
+  "title": "도전적인 포즈",
+  "date": "2026-12-31",
+  "summary": "",
+  "role": "",
+  "cover": "IMG-0059.webp",
+  "sample": false,
+  "draft": false,
+  "sections": [
+    {
+      "id": "bl7bwpaj",
+      "type": "section",
+      "paper": "",
+      "s": {
+        "pt": 80,
+        "pb": 140
+      },
+      "m": {
+        "pt": 48,
+        "pb": 100
+      },
+      "children": [
+        {
+          "id": "b1u62vwi",
+          "type": "title",
+          "s": {
+            "size": 60,
+            "span": 24
+          },
+          "m": {
+            "size": 36
+          }
+        },
+        {
+          "id": "bi76qxuu",
+          "type": "meta",
+          "s": {
+            "mt": 12,
+            "span": 24
+          }
+        },
+        {
+          "id": "bnvzb4f0",
+          "type": "image",
+          "src": "IMG-0059.webp",
+          "s": {
+            "mt": 56,
+            "span": 24
+          }
+        },
+        {
+          "id": "bydfdkyv",
+          "type": "turn",
+          "s": {
+            "mt": 120,
+            "span": 24
+          },
+          "m": {
+            "mt": 72
+          }
+        }
+      ]
+    }
+  ]
+}

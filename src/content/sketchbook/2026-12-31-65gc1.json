@@ -1,0 +1,65 @@
+{
+  "title": "롱코트 흰셔츠 넥타이 댄디",
+  "date": "2026-12-31",
+  "summary": "",
+  "role": "",
+  "cover": "IMG-0058.webp",
+  "sample": false,
+  "draft": false,
+  "sections": [
+    {
+      "id": "b9ee9kll",
+      "type": "section",
+      "paper": "",
+      "s": {
+        "pt": 80,
+        "pb": 140
+      },
+      "m": {
+        "pt": 48,
+        "pb": 100
+      },
+      "children": [
+        {
+          "id": "b41sgu8s",
+          "type": "title",
+          "s": {
+            "size": 60,
+            "span": 24
+          },
+          "m": {
+            "size": 36
+          }
+        },
+        {
+          "id": "bibw3b5c",
+          "type": "meta",
+          "s": {
+            "mt": 12,
+            "span": 24
+          }
+        },
+        {
+          "id": "bt1saihb",
+          "type": "image",
+          "src": "IMG-0058.webp",
+          "s": {
+            "mt": 56,
+            "span": 24
+          }
+        },
+        {
+          "id": "bo78aleb",
+          "type": "turn",
+          "s": {
+            "mt": 120,
+            "span": 24
+          },
+          "m": {
+            "mt": 72
+          }
+        }
+      ]
+    }
+  ]
+}
