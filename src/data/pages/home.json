@@ -1,0 +1,243 @@
+{
+  "description": "",
+  "paper": "white",
+  "slug": "",
+  "title": "",
+  "sections": [
+    {
+      "id": "a00o",
+      "type": "section",
+      "paper": "",
+      "s": {
+        "pt": 72,
+        "pb": 160
+      },
+      "m": {
+        "pt": 43,
+        "pb": 115
+      },
+      "children": [
+        {
+          "id": "d001",
+          "type": "doodle",
+          "shape": "image",
+          "src": "character.webp",
+          "face": "character-face.webp",
+          "seed": 3,
+          "s": {
+            "free": true,
+            "z": -1,
+            "x": 81,
+            "y": 15,
+            "w": 250
+          },
+          "m": {
+            "free": true,
+            "x": 66,
+            "y": -1,
+            "w": 116
+          }
+        },
+        {
+          "id": "a00d",
+          "type": "image",
+          "src": "sample-hills.webp",
+          "alt": "겹겹이 선 산과 붉은 해",
+          "to": "sketchbook/sample-hills/",
+          "anim": {
+            "type": "ink",
+            "on": "view",
+            "dur": 1800
+          },
+          "s": {
+            "col": 1,
+            "span": 10,
+            "row": 1,
+            "rows": 2
+          },
+          "m": {
+            "order": 2,
+            "mt": 56
+          },
+          "line": {
+            "type": "pen",
+            "width": 2.8
+          }
+        },
+        {
+          "id": "a00g",
+          "type": "group",
+          "s": {
+            "col": 12,
+            "span": 12,
+            "row": 1,
+            "mt": 4
+          },
+          "m": {
+            "order": 1,
+            "mt": 72
+          },
+          "children": [
+            {
+              "id": "a00e",
+              "type": "text",
+              "tag": "h1",
+              "html": "Zeroin은 그림을 그리고<br>만화를 만들고<br>생각을 글로 적습니다",
+              "s": {
+                "size": 84
+              },
+              "m": {
+                "size": 54
+              }
+            },
+            {
+              "id": "a00f",
+              "type": "button",
+              "label": "의뢰받은 작업 보기",
+              "to": "portfolio/",
+              "plain": true,
+              "s": {
+                "mt": 24
+              }
+            }
+          ]
+        },
+        {
+          "id": "a00h",
+          "type": "image",
+          "src": "sample-pot.webp",
+          "alt": "붉은 화분의 검은 식물",
+          "to": "sketchbook/sample-pot/",
+          "anim": {
+            "type": "ink",
+            "on": "view",
+            "dur": 1800,
+            "delay": 120
+          },
+          "s": {
+            "col": 19,
+            "span": 6,
+            "row": 2,
+            "rows": 2,
+            "mt": 80
+          },
+          "m": {
+            "order": 5,
+            "mt": 64
+          },
+          "line": {
+            "type": "pen",
+            "width": 2.8
+          }
+        },
+        {
+          "id": "a00k",
+          "type": "group",
+          "s": {
+            "col": 4,
+            "span": 7,
+            "row": 3,
+            "mt": 120
+          },
+          "m": {
+            "order": 4,
+            "mt": 64
+          },
+          "children": [
+            {
+              "id": "a00i",
+              "type": "text",
+              "tag": "h2",
+              "html": "글",
+              "to": "writing/"
+            },
+            {
+              "id": "a00j",
+              "type": "list",
+              "collection": "writing",
+              "layout": "lines",
+              "count": 4,
+              "s": {
+                "mt": 12
+              },
+              "line": {
+                "type": "pen",
+                "width": 2.8
+              }
+            }
+          ]
+        },
+        {
+          "id": "a00n",
+          "type": "group",
+          "s": {
+            "col": 12,
+            "span": 6,
+            "row": 3,
+            "mt": 88
+          },
+          "m": {
+            "order": 3,
+            "mt": 64
+          },
+          "children": [
+            {
+              "id": "a00l",
+              "type": "list",
+              "collection": "comics",
+              "layout": "book",
+              "count": 1,
+              "to": "index",
+              "line": {
+                "type": "pen",
+                "width": 2.8
+              },
+              "plain": true,
+              "s": {}
+            },
+            {
+              "id": "a00m",
+              "type": "text",
+              "tag": "h2",
+              "html": "만화",
+              "to": "comics/",
+              "s": {
+                "mt": 12
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a00q",
+      "type": "section",
+      "paper": "black",
+      "s": {
+        "pt": 0,
+        "pb": 0
+      },
+      "m": {
+        "pt": 0,
+        "pb": 0
+      },
+      "children": [
+        {
+          "id": "a00p",
+          "type": "list",
+          "collection": "portfolio",
+          "layout": "ring",
+          "title": "포트폴리오",
+          "cards": 40,
+          "tilt": 62,
+          "speed": 30,
+          "line": {
+            "type": "pen",
+            "width": 2.8
+          }
+        }
+      ],
+      "wide": true
+    }
+  ]
+}

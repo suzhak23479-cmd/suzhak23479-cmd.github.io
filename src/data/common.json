@@ -1,0 +1,228 @@
+{
+  "name": "Zeroin",
+  "description": "그림과 디자인, 만화, 글을 모아 두는 Zeroin의 사이트입니다.",
+  "email": "suzhak23479@gmail.com",
+  "lang": "ko",
+  "design": "note",
+  "note": {
+    "hi": "안녕하세요, 저는",
+    "word": "ZEROIN",
+    "about": "<p>그림과 디자인을 하고, 만화를 그리고, 글을 씁니다.</p><p>의뢰받은 작업은 검은 종이에, 혼자 좋아서 그린 것은 흰 종이에 둡니다. 두 가지는 섞지 않습니다.</p>",
+    "icon": true
+  },
+  "theme": {
+    "size": 27,
+    "max": 1560,
+    "fonts": {
+      "loud": "East Sea Dokdo",
+      "hand": "Nanum Pen Script"
+    },
+    "customFonts": [],
+    "spill": {
+      "on": true,
+      "kind": "doodle",
+      "kinds": [
+        "star",
+        "heart",
+        "sun",
+        "moon",
+        "cloud",
+        "flower",
+        "bolt",
+        "smile",
+        "spiral",
+        "note",
+        "drop",
+        "fish"
+      ],
+      "colors": [
+        "#141414",
+        "#dcdcdc",
+        "#d8331f"
+      ]
+    },
+    "crayons": {
+      "red": "#d8331f",
+      "blue": "#2447d8",
+      "green": "#1f7a4d",
+      "yellow": "#f0b400"
+    },
+    "white": {
+      "paper": "#ffffff",
+      "ink": "#141414",
+      "soft": "#5a5a5a",
+      "ghost": "#dcdcdc",
+      "rule": "#c3d8ec",
+      "edge": "#efa8a0"
+    },
+    "black": {
+      "paper": "#121417",
+      "ink": "#ffffff",
+      "soft": "#b4b4b4",
+      "ghost": "#333333",
+      "rule": "#2b3440",
+      "edge": "#7c3d38"
+    },
+    "sheet": {
+      "kind": "lines",
+      "gap": 40,
+      "rough": 45,
+      "margin": true,
+      "wire": true
+    },
+    "float": {
+      "on": true,
+      "count": 10,
+      "size": 92,
+      "speed": 100,
+      "react": "push",
+      "kinds": [
+        "star",
+        "heart",
+        "sun",
+        "flower",
+        "cloud",
+        "moon",
+        "smile",
+        "note",
+        "fish"
+      ],
+      "pics": [
+        {
+          "src": "character.webp",
+          "face": "character-face.webp"
+        }
+      ]
+    },
+    "leap": {
+      "picture": false
+    }
+  },
+  "header": [
+    {
+      "id": "a004",
+      "type": "section",
+      "paper": "",
+      "s": {
+        "pt": 24,
+        "pb": 0
+      },
+      "m": {
+        "pt": 14,
+        "pb": 0
+      },
+      "children": [
+        {
+          "id": "a001",
+          "type": "logo",
+          "s": {
+            "col": 1,
+            "span": 4,
+            "valign": "center"
+          },
+          "m": {
+            "col": 1,
+            "span": 5
+          }
+        },
+        {
+          "id": "a002",
+          "type": "menu",
+          "items": [
+            {
+              "label": "포트폴리오",
+              "to": "portfolio/"
+            },
+            {
+              "label": "낙서장",
+              "to": "sketchbook/"
+            },
+            {
+              "label": "만화",
+              "to": "comics/"
+            },
+            {
+              "label": "글",
+              "to": "writing/"
+            }
+          ],
+          "s": {
+            "col": 7,
+            "span": 18,
+            "valign": "center",
+            "align": "right"
+          },
+          "m": {
+            "col": 6,
+            "span": 19
+          }
+        },
+        {
+          "id": "a003",
+          "type": "line",
+          "line": {
+            "type": "pen",
+            "width": 2.6
+          },
+          "s": {
+            "col": 1,
+            "span": 24,
+            "mt": 20
+          }
+        }
+      ]
+    }
+  ],
+  "footer": [
+    {
+      "id": "a007",
+      "type": "section",
+      "paper": "",
+      "s": {
+        "pt": 0,
+        "pb": 36
+      },
+      "m": {
+        "pt": 0,
+        "pb": 28
+      },
+      "children": [
+        {
+          "id": "a005",
+          "type": "line",
+          "line": {
+            "type": "pen",
+            "width": 2.6
+          },
+          "s": {
+            "col": 1,
+            "span": 24
+          }
+        },
+        {
+          "id": "a006",
+          "type": "menu",
+          "under": true,
+          "items": [
+            {
+              "label": "소개",
+              "to": "about/"
+            },
+            {
+              "label": "suzhak23479@gmail.com",
+              "to": "mail"
+            }
+          ],
+          "s": {
+            "col": 1,
+            "span": 24,
+            "mt": 20
+          }
+        }
+      ]
+    }
+  ],
+  "comments": {
+    "url": ""
+  }
+}
