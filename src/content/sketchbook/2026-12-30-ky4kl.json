@@ -1,0 +1,65 @@
+{
+  "title": "도전적인 구도",
+  "date": "2026-12-30",
+  "summary": "",
+  "role": "",
+  "cover": "IMG-0038.webp",
+  "sample": false,
+  "draft": false,
+  "sections": [
+    {
+      "id": "bjfiwahx",
+      "type": "section",
+      "paper": "",
+      "s": {
+        "pt": 80,
+        "pb": 140
+      },
+      "m": {
+        "pt": 48,
+        "pb": 100
+      },
+      "children": [
+        {
+          "id": "b9dodwb9",
+          "type": "title",
+          "s": {
+            "size": 60,
+            "span": 24
+          },
+          "m": {
+            "size": 36
+          }
+        },
+        {
+          "id": "bvfv79bo",
+          "type": "meta",
+          "s": {
+            "mt": 12,
+            "span": 24
+          }
+        },
+        {
+          "id": "b4voh1b0",
+          "type": "image",
+          "src": "IMG-0038.webp",
+          "s": {
+            "mt": 56,
+            "span": 24
+          }
+        },
+        {
+          "id": "bmid0fp4",
+          "type": "turn",
+          "s": {
+            "mt": 120,
+            "span": 24
+          },
+          "m": {
+            "mt": 72
+          }
+        }
+      ]
+    }
+  ]
+}
